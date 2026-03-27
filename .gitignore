@@ -1,0 +1,17 @@
+*
+
+!.gitignore
+
+!conf
+conf/*
+!conf/default.conf
+!conf/proxy.conf
+
+!docker-compose.yml
+
+!script-windows.ps1
+!script-windows-old.ps1
+!script-ubuntu.sh
+!script-macos.sh
+!SETUP_GUIDE
+!setup-generator

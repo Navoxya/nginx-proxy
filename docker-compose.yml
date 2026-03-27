@@ -1,0 +1,21 @@
+services:
+  nginx-proxy:
+    container_name: nginx-proxy
+    restart: "no"
+    image: nginx
+    networks:
+      #- network
+      network:
+        ipv4_address: 172.24.0.2
+    volumes:
+      - ./conf:/etc/nginx/conf.d
+      - ./certificates:/etc/nginx/certificates
+
+networks:
+    network:
+      name: nginx-proxy-network
+      ipam:
+        config:
+          - subnet: 172.24.0.0/16
+            gateway: 172.24.0.1
+            ip_range: 172.24.1.0/24
